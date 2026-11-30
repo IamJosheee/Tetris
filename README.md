@@ -1,4 +1,4 @@
-# TetrisInremental
+# Tetris Incremental
 
 Juego de Tetris incremental hecho con **Godot 4.7** (renderer Compatibility).
 
